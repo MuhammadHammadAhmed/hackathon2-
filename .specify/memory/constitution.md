@@ -1,55 +1,52 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+    Sync Impact Report
+    - Version change: 0.0.0 -> 1.0.0
+    - List of modified principles:
+        - Principle 1: Spec-Driven Development
+        - Principle 2: Clean Code and Structure
+        - Principle 3: In-Memory Simplicity (Phase I)
+        - Principle 4: Core Functionality Focus
+        - Principle 5: Testable by Design
+    - Added sections: Technology Stack, Development Workflow
+    - Removed sections: None
+    - Templates requiring updates:
+        - ✅ .specify/templates/plan-template.md
+        - ✅ .specify/templates/spec-template.md
+        - ✅ .specify/templates/tasks-template.md
+    - Follow-up TODOs: None
+-->
+# The Evolution of Todo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development
+All features MUST be defined and approved via specifications, plans, and tasks using Spec-Kit Plus before any implementation begins. This ensures clarity, alignment, and a traceable development process.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clean Code and Structure
+All code MUST adhere to clean code principles and maintain a proper Python project structure. Code should be readable, maintainable, and follow PEP 8 style guidelines to ensure quality and consistency.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. In-Memory Simplicity (Phase I)
+For Phase I, all task data MUST be stored in-memory. No file-based or database persistence is to be implemented. This aligns with the hackathon's objective of focusing on core logic over infrastructure.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Core Functionality Focus
+Development MUST focus exclusively on the five specified basic-level features: Add, Delete, Update, View, and Mark Complete. No additional features should be introduced in this phase.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Testable by Design
+Code MUST be structured in a way that facilitates unit testing, with clear separation of concerns. While full test suites are not required for Phase I, this ensures the application is ready for future expansion and validation.
 
-### [PRINCIPLE_6_NAME]
+## Technology Stack
 
+- Python 3.13+
+- UV for environment management
+- Claude Code for development assistance
+- Spec-Kit Plus for spec-driven development
 
-[PRINCIPLE__DESCRIPTION]
+## Development Workflow
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+The development process will follow the guidelines set by Spec-Kit Plus, starting from specs, moving to planning and tasks, and then implementation.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is the single source of truth for project principles. All development activities must comply with it. Any amendments require team consensus and must be documented.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-09 | **Last Amended**: 2025-12-09
