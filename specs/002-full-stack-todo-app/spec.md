@@ -5,6 +5,10 @@
 **Status**: Draft
 **Input**: User description: "Create specifications for the Phase II: Todo Full-Stack Web Application"
 
+## Context
+
+This Phase II specification details the transformation of the Phase I in-memory Python console Todo application into a full-stack, multi-user web application. It expands the core functionality by introducing persistent storage, a secure API, and a responsive web interface. The basic CRUD operations (Add, Delete, Update, View, Mark Complete) remain central, but are now delivered through a web-based experience.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Manage Personal Todos (Priority: P1)
