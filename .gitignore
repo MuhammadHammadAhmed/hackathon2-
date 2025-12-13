@@ -6,6 +6,14 @@ venv/
 dist/
 *.egg-info/
 .todos.pkl
+.ruff_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+*.log
+.env*
 
 # Universal
 .DS_Store

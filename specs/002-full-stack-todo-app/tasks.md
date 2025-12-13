@@ -13,10 +13,10 @@
 
 **Purpose**: Project initialization and basic structure.
 
-- [ ] T001 Create backend directory structure: `backend/src/api`, `backend/src/models`, `backend/src/services`, `backend/tests`
-- [ ] T002 Create frontend directory structure: `frontend/src/components`, `frontend/src/pages`, `frontend/src/services`, `frontend/tests`
-- [ ] T003 [P] Initialize backend dependencies: Create `backend/requirements.txt` with `fastapi`, `uvicorn`, `sqlmodel`, `psycopg2-binary`
-- [ ] T004 [P] Initialize frontend dependencies: Create `frontend/package.json` with `next`, `react`, `react-dom`, `@better-auth/react`
+- [x] T001 Create backend directory structure: `backend/src/api`, `backend/src/models`, `backend/src/services`, `backend/tests`
+- [x] T002 Create frontend directory structure: `frontend/src/components`, `frontend/src/pages`, `frontend/src/services`, `frontend/tests`
+- [x] T003 [P] Initialize backend dependencies: Create `backend/requirements.txt` with `fastapi`, `uvicorn`, `sqlmodel`, `psycopg2-binary`
+- [x] T004 [P] Initialize frontend dependencies: Create `frontend/package.json` with `next`, `react`, `react-dom`, `@better-auth/react`
 
 ---
 
