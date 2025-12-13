@@ -28,13 +28,13 @@
 
 ### Implementation for User Story 2
 
-- [ ] T005 [P] [US2] Backend: Create a middleware in `backend/src/api/security.py` to decode and validate JWTs from Better Auth.
-- [ ] T006 [US2] Backend: Protect the main API router by applying the JWT middleware in `backend/src/main.py`.
-- [ ] T007 [P] [US2] Frontend: Create the sign-up page at `frontend/src/pages/signup.tsx` using Better Auth components.
-- [ ] T008 [P] [US2] Frontend: Create the sign-in page at `frontend/src/pages/signin.tsx` using Better Auth components.
-- [ ] T009 [US2] Frontend: Create a protected layout component in `frontend/src/components/ProtectedLayout.tsx` that redirects unauthenticated users to the sign-in page.
-- [ ] T010 [US2] Frontend: Create a user context provider in `frontend/src/context/UserProvider.tsx` to manage and distribute user session state.
-- [ ] T011 [US2] Frontend: Wrap the main application in `frontend/src/pages/_app.tsx` with the Better Auth provider and the UserProvider.
+- [x] T005 [P] [US2] Backend: Create a middleware in `backend/src/api/security.py` to decode and validate JWTs from Better Auth.
+- [x] T006 [US2] Backend: Protect the main API router by applying the JWT middleware in `backend/src/main.py`.
+- [x] T007 [P] [US2] Frontend: Create the sign-up page at `frontend/src/pages/signup.tsx` using Better Auth components.
+- [x] T008 [P] [US2] Frontend: Create the sign-in page at `frontend/src/pages/signin.tsx` using Better Auth components.
+- [x] T009 [US2] Frontend: Create a protected layout component in `frontend/src/components/ProtectedLayout.tsx` that redirects unauthenticated users to the sign-in page.
+- [x] T010 [US2] Frontend: Create a user context provider in `frontend/src/context/UserProvider.tsx` to manage and distribute user session state.
+- [x] T011 [US2] Frontend: Wrap the main application in `frontend/src/pages/_app.tsx` with the Better Auth provider and the UserProvider.
 
 **Checkpoint**: Foundation ready. Users can sign up, log in, and log out. Protected pages are inaccessible to unauthenticated users.
 
@@ -47,7 +47,7 @@
 
 ### Implementation for User Story 1
 
-- [ ] T012 [P] [US1] Backend: Define the `Task` and `User` models in `backend/src/models/task.py` based on `data-model.md`.
+- [x] T012 [P] [US1] Backend: Define the `Task` and `User` models in `backend/src/models/task.py` based on `data-model.md`.
 - [ ] T013 [P] [US1] Backend: Implement database session management in `backend/src/db.py`.
 - [ ] T014 [US1] Backend: Implement the core business logic for task CRUD operations in `backend/src/services/task_service.py`. Ensure all queries are filtered by `user_id`.
 - [ ] T015 [US1] Backend: Define the API routes for tasks (`/api/{user_id}/tasks`, etc.) in `backend/src/api/tasks.py`, following the `openapi.yml` contract.
