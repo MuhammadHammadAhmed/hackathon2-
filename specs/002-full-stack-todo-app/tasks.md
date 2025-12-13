@@ -48,15 +48,15 @@
 ### Implementation for User Story 1
 
 - [x] T012 [P] [US1] Backend: Define the `Task` and `User` models in `backend/src/models/task.py` based on `data-model.md`.
-- [ ] T013 [P] [US1] Backend: Implement database session management in `backend/src/db.py`.
-- [ ] T014 [US1] Backend: Implement the core business logic for task CRUD operations in `backend/src/services/task_service.py`. Ensure all queries are filtered by `user_id`.
-- [ ] T015 [US1] Backend: Define the API routes for tasks (`/api/{user_id}/tasks`, etc.) in `backend/src/api/tasks.py`, following the `openapi.yml` contract.
-- [ ] T016 [US1] Backend: Mount the tasks router in the main FastAPI application at `backend/src/main.py`.
-- [ ] T017 [P] [US1] Frontend: Create an API client in `frontend/src/services/api.ts` with functions to fetch, create, update, and delete tasks.
-- [ ] T018 [P] [US1] Frontend: Create the `TaskItem.tsx` component in `frontend/src/components/TaskItem.tsx` to display a single task with its actions (edit, delete, complete).
-- [ ] T019 [P] [US1] Frontend: Create the `TaskList.tsx` component in `frontend/src/components/TaskList.tsx` to display a list of `TaskItem` components.
-- [ ] T020 [P] [US1] Frontend: Create the `TaskForm.tsx` component in `frontend/src/components/TaskForm.tsx` for adding new tasks.
-- [ ] T021 [US1] Frontend: Assemble the main task management UI on the index page `frontend/src/pages/index.tsx`, using the `TaskList` and `TaskForm` components. This page must be wrapped in the `ProtectedLayout`.
+- [x] T013 [P] [US1] Backend: Implement database session management in `backend/src/db.py`.
+- [x] T014 [US1] Backend: Implement the core business logic for task CRUD operations in `backend/src/services/task_service.py`. Ensure all queries are filtered by `user_id`.
+- [x] T015 [US1] Backend: Define the API routes for tasks (`/api/{user_id}/tasks`, etc.) in `backend/src/api/tasks.py`, following the `openapi.yml` contract.
+- [x] T016 [US1] Backend: Mount the tasks router in the main FastAPI application at `backend/src/main.py`.
+- [x] T017 [P] [US1] Frontend: Create an API client in `frontend/src/services/api.ts` with functions to fetch, create, update, and delete tasks.
+- [x] T018 [P] [US1] Frontend: Create the `TaskItem.tsx` component in `frontend/src/components/TaskItem.tsx` to display a single task with its actions (edit, delete, complete).
+- [x] T019 [P] [US1] Frontend: Create the `TaskList.tsx` component in `frontend/src/components/TaskList.tsx` to display a list of `TaskItem` components.
+- [x] T020 [P] [US1] Frontend: Create the `TaskForm.tsx` component in `frontend/src/components/TaskForm.tsx` for adding new tasks.
+- [x] T021 [US1] Frontend: Assemble the main task management UI on the index page `frontend/src/pages/index.tsx`, using the `TaskList` and `TaskForm` components. This page must be wrapped in the `ProtectedLayout`.
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently.
 
